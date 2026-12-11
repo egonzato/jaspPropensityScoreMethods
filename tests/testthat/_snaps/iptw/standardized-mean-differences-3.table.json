@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Covariate": "age",
+      "SMD After": -0.192,
+      "SMD Before": -0.242
+    },
+    {
+      "Covariate": "educ",
+      "SMD After": 0.08,
+      "SMD Before": 0.045
+    },
+    {
+      "Covariate": "race_black",
+      "SMD After": 0.165,
+      "SMD Before": 1.671
+    },
+    {
+      "Covariate": "race_hispan",
+      "SMD After": 0.038,
+      "SMD Before": -0.277
+    },
+    {
+      "Covariate": "race_white",
+      "SMD After": -0.188,
+      "SMD Before": -1.408
+    },
+    {
+      "Covariate": "married",
+      "SMD After": -0.255,
+      "SMD Before": -0.721
+    },
+    {
+      "Covariate": "re74",
+      "SMD After": -0.296,
+      "SMD Before": -0.596
+    }
+  ],
+  "footnotes": [],
+  "name": "smdTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Covariate",
+        "title": "Covariate",
+        "type": "string"
+      },
+      {
+        "name": "SMD Before",
+        "title": "SMD Before",
+        "type": "number"
+      },
+      {
+        "name": "SMD After",
+        "title": "SMD After",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Standardized Mean Differences"
+}

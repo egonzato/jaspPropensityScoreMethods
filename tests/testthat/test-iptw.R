@@ -17,23 +17,14 @@ test_that("Default IPTW results match", {
   results <- jaspTools::runAnalysis("iptw", testthat::test_path("lalonde.csv"), options)
   expect_identical(results[["status"]], "complete")
 
-  table <- results[["results"]][["essTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(70.6, 38.1, "Treated", 185, 331.8, 77.3, "Untreated", 429),
-    label = "Effective Sample Size")
+  table <- results[["results"]][["essTable"]]
+  jaspTools::expect_snapshot_table(table, "effective-sample-size")
 
-  table <- results[["results"]][["smdTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("age", -0.192, -0.242, "educ", 0.08, 0.045, "race_black", 0.165,
-      1.671, "race_hispan", 0.038, -0.277, "race_white", -0.188, -1.408,
-      "married", -0.255, -0.721, "re74", -0.296, -0.596),
-    label = "Standardized Mean Differences")
+  table <- results[["results"]][["smdTable"]]
+  jaspTools::expect_snapshot_table(table, "standardized-mean-differences")
 
-  table <- results[["results"]][["weightSummary"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("Treated", 27.513, 2.904, 1.499, 1.263, 185, 3.708, "Untreated",
-      4.734, 1.441, 1.087, 1.013, 429, 0.781),
-    label = "Weight Summary")
+  table <- results[["results"]][["weightSummary"]]
+  jaspTools::expect_snapshot_table(table, "weight-summary")
 })
 
 test_that("Stabilized and truncated weights results match", {
@@ -45,23 +36,14 @@ test_that("Stabilized and truncated weights results match", {
   results <- jaspTools::runAnalysis("iptw", testthat::test_path("lalonde.csv"), options)
   expect_identical(results[["status"]], "complete")
 
-  table <- results[["results"]][["essTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(105, 56.8, "Treated", 185, 337.5, 78.7, "Untreated", 429),
-    label = "Effective Sample Size")
+  table <- results[["results"]][["essTable"]]
+  jaspTools::expect_snapshot_table(table, "effective-sample-size-2")
 
-  table <- results[["results"]][["smdTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("age", -0.168, -0.242, "educ", 0.075, 0.045, "race_black", 0.388,
-      1.671, "race_hispan", 0.078, -0.277, "race_white", -0.435, -1.408,
-      "married", -0.38, -0.721, "re74", -0.317, -0.596),
-    label = "Standardized Mean Differences")
+  table <- results[["results"]][["smdTable"]]
+  jaspTools::expect_snapshot_table(table, "standardized-mean-differences-2")
 
-  table <- results[["results"]][["weightSummary"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("Treated", 2.444, 0.748, 0.452, 0.414, 185, 0.655, "Untreated",
-      2.444, 0.999, 0.759, 0.708, 429, 0.521),
-    label = "Weight Summary")
+  table <- results[["results"]][["weightSummary"]]
+  jaspTools::expect_snapshot_table(table, "weight-summary-2")
 })
 
 test_that("Custom treatment formula (IPTW) results match", {
@@ -71,23 +53,14 @@ test_that("Custom treatment formula (IPTW) results match", {
   results <- jaspTools::runAnalysis("iptw", testthat::test_path("lalonde.csv"), options)
   expect_identical(results[["status"]], "complete")
 
-  table <- results[["results"]][["essTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(70.6, 38.1, "Treated", 185, 331.8, 77.3, "Untreated", 429),
-    label = "Effective Sample Size")
+  table <- results[["results"]][["essTable"]]
+  jaspTools::expect_snapshot_table(table, "effective-sample-size-3")
 
-  table <- results[["results"]][["smdTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("age", -0.192, -0.242, "educ", 0.08, 0.045, "race_black", 0.165,
-      1.671, "race_hispan", 0.038, -0.277, "race_white", -0.188, -1.408,
-      "married", -0.255, -0.721, "re74", -0.296, -0.596),
-    label = "Standardized Mean Differences")
+  table <- results[["results"]][["smdTable"]]
+  jaspTools::expect_snapshot_table(table, "standardized-mean-differences-3")
 
-  table <- results[["results"]][["weightSummary"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("Treated", 27.513, 2.904, 1.499, 1.263, 185, 3.708, "Untreated",
-      4.734, 1.441, 1.087, 1.013, 429, 0.781),
-    label = "Weight Summary")
+  table <- results[["results"]][["weightSummary"]]
+  jaspTools::expect_snapshot_table(table, "weight-summary-3")
 })
 
 test_that("IPTW plots are created", {

@@ -1,0 +1,59 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Control": 429,
+      "Sample": "All (ESS)",
+      "Treated": 185
+    },
+    {
+      "Control": 429,
+      "Sample": "All",
+      "Treated": 185
+    },
+    {
+      "Control": 113,
+      "Sample": "Matched (ESS)",
+      "Treated": 113
+    },
+    {
+      "Control": 113,
+      "Sample": "Matched",
+      "Treated": 113
+    },
+    {
+      "Control": 316,
+      "Sample": "Unmatched",
+      "Treated": 72
+    },
+    {
+      "Control": 0,
+      "Sample": "Discarded",
+      "Treated": 0
+    }
+  ],
+  "footnotes": [],
+  "name": "SampleSizes",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Sample",
+        "title": "Sample",
+        "type": "string"
+      },
+      {
+        "name": "Control",
+        "title": "Control",
+        "type": "number"
+      },
+      {
+        "name": "Treated",
+        "title": "Treated",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Sample sizes"
+}

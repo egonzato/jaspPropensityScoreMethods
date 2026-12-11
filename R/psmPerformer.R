@@ -1,3 +1,12 @@
+# Variance ratios are numeric, including when a binary covariate has a blank cell.
+.addBalanceRows <- function(table, data) {
+  for (column in names(data)) {
+    type <- if (column == "Var. Ratio") "number" else NULL
+    table$addColumnInfo(name = column, type = type, format = "")
+  }
+  table$addRows(data)
+}
+
 # covariate balance before matching
 .createSummaryTableBefore=function(jaspResults, matched, options) {
   summary=summary(matched)
@@ -13,8 +22,7 @@
   table$dependOn(c("method_dropdown", "treatment", "confounders","customFormula","caliper","caliperEnabled",
                    "distance_dropdown","ratio", "replacement", "distance"))
   table$setExpectedSize(nrow(df), length(colnames(df)))
-  # Add all data
-  table$addRows(df)
+  .addBalanceRows(table, df)
   jaspResults[["balanceTableBefore"]]=table
 }
 # covariate balance after matching
@@ -31,8 +39,7 @@
   table$dependOn(c("method_dropdown", "treatment", "confounders","customFormula","caliper","caliperEnabled",
                  "distance_dropdown","ratio", "replacement", "distance"))
   table$setExpectedSize(nrow(df), length(colnames(df)))
-  # Add all data
-  table$addRows(df)
+  .addBalanceRows(table, df)
   jaspResults[["balanceTableAfter"]]=table
 }
 # sample size table

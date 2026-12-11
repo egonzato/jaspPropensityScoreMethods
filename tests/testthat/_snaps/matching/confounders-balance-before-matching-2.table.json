@@ -1,0 +1,130 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Covariate": "distance",
+      "Means Control": 0.18497908105982594,
+      "Means Treated": 0.5710485097635044,
+      "Std. Mean Diff.": 1.7864380761195597,
+      "Var. Ratio": 0.8760231936946496,
+      "eCDF Max": 0.641932841932842,
+      "eCDF Mean": 0.3762360549245795
+    },
+    {
+      "Covariate": "age",
+      "Means Control": 28.03030303030303,
+      "Means Treated": 25.816216216216215,
+      "Std. Mean Diff.": -0.3094452619979815,
+      "Var. Ratio": 0.439995463435061,
+      "eCDF Max": 0.15772695772695777,
+      "eCDF Mean": 0.08133906633906637
+    },
+    {
+      "Covariate": "educ",
+      "Means Control": 10.235431235431236,
+      "Means Treated": 10.345945945945946,
+      "Std. Mean Diff.": 0.054964661388835385,
+      "Var. Ratio": 0.4958933714292091,
+      "eCDF Max": 0.11137151137151141,
+      "eCDF Mean": 0.03472231893284527
+    },
+    {
+      "Covariate": "raceblack",
+      "Means Control": 0.20279720279720279,
+      "Means Treated": 0.8432432432432433,
+      "Std. Mean Diff.": 1.7615418898154271,
+      "Var. Ratio": "",
+      "eCDF Max": 0.6404460404460405,
+      "eCDF Mean": 0.6404460404460405
+    },
+    {
+      "Covariate": "racehispan",
+      "Means Control": 0.14219114219114218,
+      "Means Treated": 0.05945945945945946,
+      "Std. Mean Diff.": -0.34984254159842165,
+      "Var. Ratio": "",
+      "eCDF Max": 0.08273168273168272,
+      "eCDF Mean": 0.08273168273168272
+    },
+    {
+      "Covariate": "racewhite",
+      "Means Control": 0.655011655011655,
+      "Means Treated": 0.0972972972972973,
+      "Std. Mean Diff.": -1.8818676009751303,
+      "Var. Ratio": "",
+      "eCDF Max": 0.5577143577143577,
+      "eCDF Mean": 0.5577143577143577
+    },
+    {
+      "Covariate": "married0",
+      "Means Control": 0.48717948717948717,
+      "Means Treated": 0.8108108108108109,
+      "Std. Mean Diff.": 0.8263092723407167,
+      "Var. Ratio": "",
+      "eCDF Max": 0.3236313236313237,
+      "eCDF Mean": 0.3236313236313237
+    },
+    {
+      "Covariate": "married1",
+      "Means Control": 0.5128205128205128,
+      "Means Treated": 0.1891891891891892,
+      "Std. Mean Diff.": -0.8263092723407163,
+      "Var. Ratio": "",
+      "eCDF Max": 0.3236313236313236,
+      "eCDF Mean": 0.3236313236313236
+    },
+    {
+      "Covariate": "re74",
+      "Means Control": 5619.2365063869465,
+      "Means Treated": 2095.573688648649,
+      "Std. Mean Diff.": -0.7210838090718685,
+      "Var. Ratio": 0.5181284808561772,
+      "eCDF Max": 0.4470358470358471,
+      "eCDF Mean": 0.22479488904069914
+    }
+  ],
+  "footnotes": [],
+  "name": "balanceTableBefore",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Covariate",
+        "title": "Covariate",
+        "type": "string"
+      },
+      {
+        "name": "Means Treated",
+        "title": "Means Treated",
+        "type": "number"
+      },
+      {
+        "name": "Means Control",
+        "title": "Means Control",
+        "type": "number"
+      },
+      {
+        "name": "Std. Mean Diff.",
+        "title": "Std. Mean Diff.",
+        "type": "number"
+      },
+      {
+        "name": "Var. Ratio",
+        "title": "Var. Ratio",
+        "type": "number"
+      },
+      {
+        "name": "eCDF Mean",
+        "title": "eCDF Mean",
+        "type": "number"
+      },
+      {
+        "name": "eCDF Max",
+        "title": "eCDF Max",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Covariate balance before matching"
+}

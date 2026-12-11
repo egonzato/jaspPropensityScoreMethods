@@ -1,0 +1,67 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Group": "Treated",
+      "Max": 2.444,
+      "Mean": 0.748,
+      "Median": 0.452,
+      "Min": 0.414,
+      "N": 185,
+      "SD": 0.655
+    },
+    {
+      "Group": "Untreated",
+      "Max": 2.444,
+      "Mean": 0.999,
+      "Median": 0.759,
+      "Min": 0.708,
+      "N": 429,
+      "SD": 0.521
+    }
+  ],
+  "footnotes": [],
+  "name": "weightSummary",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Group",
+        "title": "Group",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "name": "Min",
+        "title": "Min",
+        "type": "number"
+      },
+      {
+        "name": "Max",
+        "title": "Max",
+        "type": "number"
+      },
+      {
+        "name": "Mean",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "name": "Median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "name": "SD",
+        "title": "SD",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Weight Summary"
+}

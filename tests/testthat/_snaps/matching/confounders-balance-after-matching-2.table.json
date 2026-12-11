@@ -1,0 +1,144 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "Covariate": "distance",
+      "Means Control": 0.5003937659857001,
+      "Means Treated": 0.5174463018748258,
+      "Std. Mean Diff.": 0.07890627214130204,
+      "Std. Pair Dist.": 0.06534182079197247,
+      "Var. Ratio": 1.0914568982778128,
+      "eCDF Max": 0.1926605504587156,
+      "eCDF Mean": 0.026628899918116344
+    },
+    {
+      "Covariate": "age",
+      "Means Control": 25.669724770642205,
+      "Means Treated": 26.431192660550458,
+      "Std. Mean Diff.": 0.1064242961010066,
+      "Std. Pair Dist.": 1.347705264308365,
+      "Var. Ratio": 0.3978469193936086,
+      "eCDF Max": 0.32568807339449546,
+      "eCDF Mean": 0.09770642201834863
+    },
+    {
+      "Covariate": "educ",
+      "Means Control": 10.504587155963302,
+      "Means Treated": 10.63302752293578,
+      "Std. Mean Diff.": 0.06388001422091528,
+      "Std. Pair Dist.": 0.9840455455979964,
+      "Var. Ratio": 0.5027327845532831,
+      "eCDF Max": 0.06880733944954129,
+      "eCDF Mean": 0.028005794302269436
+    },
+    {
+      "Covariate": "raceblack",
+      "Means Control": 0.724770642201835,
+      "Means Treated": 0.7339449541284404,
+      "Std. Mean Diff.": 0.025233874125747496,
+      "Std. Pair Dist.": 0.039292746852949915,
+      "Var. Ratio": "",
+      "eCDF Max": 0.00917431192660545,
+      "eCDF Mean": 0.00917431192660545
+    },
+    {
+      "Covariate": "racehispan",
+      "Means Control": 0.0871559633027523,
+      "Means Treated": 0.10091743119266056,
+      "Std. Mean Diff.": 0.05819230002059275,
+      "Std. Pair Dist.": 0.392659472043714,
+      "Var. Ratio": "",
+      "eCDF Max": 0.013761467889908258,
+      "eCDF Mean": 0.013761467889908258
+    },
+    {
+      "Covariate": "racewhite",
+      "Means Control": 0.18807339449541285,
+      "Means Treated": 0.1651376146788991,
+      "Std. Mean Diff.": -0.07739105214483778,
+      "Std. Pair Dist.": 0.26511963291902996,
+      "Var. Ratio": "",
+      "eCDF Max": 0.022935779816513763,
+      "eCDF Mean": 0.022935779816513763
+    },
+    {
+      "Covariate": "married0",
+      "Means Control": 0.7935779816513762,
+      "Means Treated": 0.8348623853211009,
+      "Std. Mean Diff.": 0.10540909690871736,
+      "Std. Pair Dist.": 0.3829863854350065,
+      "Var. Ratio": "",
+      "eCDF Max": 0.041284403669724745,
+      "eCDF Mean": 0.041284403669724745
+    },
+    {
+      "Covariate": "married1",
+      "Means Control": 0.20642201834862386,
+      "Means Treated": 0.1651376146788991,
+      "Std. Mean Diff.": -0.10540909690871741,
+      "Std. Pair Dist.": 0.38298638543500646,
+      "Var. Ratio": "",
+      "eCDF Max": 0.04128440366972477,
+      "eCDF Mean": 0.04128440366972477
+    },
+    {
+      "Covariate": "re74",
+      "Means Control": 2316.8060943119267,
+      "Means Treated": 2486.2126834862383,
+      "Std. Mean Diff.": 0.03466743412245478,
+      "Std. Pair Dist.": 0.5721815010619205,
+      "Var. Ratio": 1.3800927105464895,
+      "eCDF Max": 0.24770642201834864,
+      "eCDF Mean": 0.04875454871610886
+    }
+  ],
+  "footnotes": [],
+  "name": "balanceTableAfter",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Covariate",
+        "title": "Covariate",
+        "type": "string"
+      },
+      {
+        "name": "Means Treated",
+        "title": "Means Treated",
+        "type": "number"
+      },
+      {
+        "name": "Means Control",
+        "title": "Means Control",
+        "type": "number"
+      },
+      {
+        "name": "Std. Mean Diff.",
+        "title": "Std. Mean Diff.",
+        "type": "number"
+      },
+      {
+        "name": "Var. Ratio",
+        "title": "Var. Ratio",
+        "type": "number"
+      },
+      {
+        "name": "eCDF Mean",
+        "title": "eCDF Mean",
+        "type": "number"
+      },
+      {
+        "name": "eCDF Max",
+        "title": "eCDF Max",
+        "type": "number"
+      },
+      {
+        "name": "Std. Pair Dist.",
+        "title": "Std. Pair Dist.",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Covariate balance after matching"
+}

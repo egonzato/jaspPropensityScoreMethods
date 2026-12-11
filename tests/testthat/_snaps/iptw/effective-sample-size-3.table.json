@@ -1,0 +1,46 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ESS": 70.6,
+      "ESS/N (%)": 38.1,
+      "Group": "Treated",
+      "N": 185
+    },
+    {
+      "ESS": 331.8,
+      "ESS/N (%)": 77.3,
+      "Group": "Untreated",
+      "N": 429
+    }
+  ],
+  "footnotes": [],
+  "name": "essTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "Group",
+        "title": "Group",
+        "type": "string"
+      },
+      {
+        "name": "N",
+        "title": "N",
+        "type": "integer"
+      },
+      {
+        "name": "ESS",
+        "title": "ESS",
+        "type": "number"
+      },
+      {
+        "name": "ESS/N (%)",
+        "title": "ESS/N (%)",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Effective Sample Size"
+}
